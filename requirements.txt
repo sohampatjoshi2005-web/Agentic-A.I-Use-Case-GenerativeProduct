@@ -1,0 +1,22 @@
+# LangGraph Email Automation Agent
+# 
+# Core dependencies for the email automation workflow
+
+# LangGraph: Graph-based workflow orchestration
+langgraph>=0.2.0
+
+# LangChain Core: Foundation for LLM integrations
+langchain-core>=0.3.0
+
+# OpenAI Integration: Optional - for LLM-powered reply generation
+# Set OPENAI_API_KEY environment variable to enable
+langchain-openai>=0.2.0
+
+# HTTP requests: Used to call Resend API for email delivery
+requests>=2.31.0
+
+# Streamlit: Web framework for interactive dashboard/frontend
+streamlit>=1.28.0
+
+# Environment variables: Load from .env file
+python-dotenv>=1.0.0
